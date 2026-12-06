@@ -19,15 +19,6 @@ I work on data science projects that connect modeling to decisions: who to conta
 | [Fraud Guard MLOps](https://github.com/nleins5/fraud-guard-mlops) | Which transactions should enter manual review? | Cost-based review policy with **65.64% recall** on simulated fraud |
 
 ---
-
-### Achievements & Protocol Status
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nleins5&theme=tokyonight&no-bg=true&no-frame=true&column=7&margin-w=15" width="100%" />
-</div>
-
----
-
 ### Core Operations & Stack
 
 | Domain | Primary Technologies |
