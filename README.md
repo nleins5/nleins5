@@ -1,23 +1,9 @@
 ### About Me
 
 Simply enjoy uploading my works, looks pretty cool, ig
----
-
-### Featured Data Science Projects
-
-| Project | Business question | Evidence |
-| :--- | :--- | :--- |
-| [Causal Retention Lab](https://github.com/nleins5/causal-retention-lab) | Which customers should receive a retention offer? | Uplift model and an estimated **$70K policy value** in a simulated experiment |
-| [Demand Forecast Command Center](https://github.com/nleins5/demand-forecast-command-center) | How much stock will each store need? | Rolling backtests with **6.21% WMAPE** on simulated demand |
-| [Fraud Guard MLOps](https://github.com/nleins5/fraud-guard-mlops) | Which transactions should enter manual review? | Cost-based review policy with **65.64% recall** on simulated fraud |
 
 ---
-### Core Operations & Stack
 
-| Domain | Primary Technologies |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, C++ |
-| **Data & AI** | Jupyter, Pandas, Scikit-learn |
-| **Frontend** | React, TailwindCSS, HTML5/CSS3 |
-| **Infrastructure** | Git, GitHub Actions, Linux/Bash |
+
+
 
