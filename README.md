@@ -6,8 +6,7 @@
 
 ### About Me
 
-I work on data science projects that connect modeling to decisions: who to contact, how much to stock, and which transactions to review. These portfolio case studies use simulated data so the experiments are reproducible and their assumptions are visible.
-
+Simply enjoy uploading my works, looks pretty cool, ig
 ---
 
 ### Featured Data Science Projects
