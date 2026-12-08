@@ -1,9 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Anh%20Nguyen/>
-</div>
-
----
-
 ### About Me
 
 Simply enjoy uploading my works, looks pretty cool, ig
