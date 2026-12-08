@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Anh%20Nguyen&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20Applied%20AI%20Engineer&descAlignY=51&descFontSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Anh%20Nguyen/>
 </div>
 
 ---
